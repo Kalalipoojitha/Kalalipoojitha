@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Kalali Poojitha</h1>
-<h3 align="center">Java Full Stack Developer | Fresher</h3>
+
+<h3 align="center">Java Full Stack Developer</h3>
 
 <p align="center">
 🌱 Learning Spring Boot, SQL, REST APIs & Backend Development
@@ -9,7 +10,7 @@
 
 ## 👩‍💻 About Me
 
-💻 Java Full Stack Developer (Fresher)
+💻 Currently working on Java Full Stack Development projects
 🌱 Currently learning Spring Boot, REST APIs, SQL
 🤝 Looking to collaborate on Java & Web Development Projects
 💬 Ask me about Java, HTML, CSS, JavaScript, JSP, Servlets, MySQL
@@ -27,22 +28,27 @@
 <img src="https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Angular-red?style=for-the-badge&logo=angular&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
 ---
 
 ## 🚀 Projects
 
-### Corporate Dashboard Project
+### 🎓 Student-Based Major Project
 
-✔ Login Authentication
-✔ Dashboard UI
-✔ Java + JSP + Servlets + MySQL
+✔ College major project based on a student system
+✔ Worked on project implementation and development
 
-### Login Authentication System
+### 🧠 EEG Project
 
-✔ User Login & Validation
-✔ Backend Integration using Java
+✔ Academic project based on EEG concepts
+✔ Gained hands-on learning and project experience
+
+### 💼 Corporate Dashboard (Currently Working)
+
+🚧 Currently building a Corporate Dashboard project
+✔ Using Java, JSP, Servlets, HTML, CSS and MySQL
 
 ---
 
@@ -50,10 +56,12 @@
 
 📧 Email: [kalalipoojithamca@gmail.com](mailto:kalalipoojithamca@gmail.com)
 
-🔗 LinkedIn: [www.linkedin.com/in/kalalipoojitha](http://www.linkedin.com/in/kalalipoojitha)
+🔗 LinkedIn: [linkedin.com/in/kalalipoojitha](https://www.linkedin.com/in/kalalipoojitha)
 
 ---
 
 ## 📊 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=Kalalipoojitha\&show_icons=true\&theme=tokyonight)
+
+![](https://streak-stats.demolab.com/?user=Kalalipoojitha\&theme=tokyonight)
