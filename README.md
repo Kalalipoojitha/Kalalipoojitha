@@ -18,6 +18,8 @@
 
 ---
 
+
+
 ## 🛠️ Skills
 
 <p>
@@ -26,10 +28,16 @@
 <img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JSP%20%26%20Servlets-green?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20API-orange?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Angular-red?style=for-the-badge&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache%20Tomcat-yellow?style=for-the-badge&logo=apache-tomcat&logoColor=black"/>
+<img src="https://img.shields.io/badge/Apache%20Maven-red?style=for-the-badge&logo=apachemaven&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
+
 
 ---
 
